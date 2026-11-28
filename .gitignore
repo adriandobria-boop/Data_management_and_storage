@@ -1,0 +1,14 @@
+# Python
+_pycache_/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrete
+.env
+
+# Fișiere generate
+05.link.html
